@@ -1,102 +1,119 @@
-🎯 Number Guessing Game – Python
 
-A simple and fun console-based Python game where the computer chooses a random number and the player tries to guess it within a limited time.
+🎯 **Number Guessing Game – Python**
 
-Each round becomes more challenging with a larger number range and a shorter time limit.
-
-This project is designed especially for beginners who want to practice basic Python programming.
+A fun and interactive console-based Python game where the computer chooses a random number and the player tries to guess it.
+Each round becomes more challenging with a larger number range and a shorter time limit, while your total score is tracked.
 
 ---
 
-📘 Project Overview
+🚀 **About**
 
-The Number Guessing Game is an interactive console game built using Python.
+The Number Guessing Game is designed to help beginners practice Python fundamentals such as loops, conditional statements, user input, and working with built-in modules.
+The game gives helpful hints (“Too high” / “Too low”) to make guessing interactive and fun.
 
-The computer generates a random number and the player must guess it correctly before the time runs out.
-
-After every guess, the program shows helpful hints so the player can improve their next guess.
-
-The player can choose how many rounds to play, and the difficulty increases automatically after each round.
+Each round increases difficulty automatically, making it a great learning project for beginners.
 
 ---
 
-✨ Features
+🛠️ **Features**
 
-• Player can choose how many rounds to play
+• Choose how many rounds to play
+• Random number generation in every round
+• Number range increases each round:
 
-• Computer generates a random number in every round
-
-• Number range increases in each round
-
-Round 1 → 1 to 50
-
-Round 2 → 1 to 100
-
-Round 3 → 1 to 150 and so on
-
-• Time limit starts from 30 seconds
-
-• Each next round reduces the time by 5 seconds
-
-• Displays hints
-
-– Too high
-
-– Too low
-
-• Calculates and displays the total score
+* Round 1 → 1 to 50
+* Round 2 → 1 to 100
+* Round 3 → 1 to 150, and so on
+  • Time limit starts at 30 seconds and decreases by 5 seconds each round
+  • Helpful hints: “Too high” / “Too low”
+  • Score is tracked and displayed at the end
 
 ---
 
-🎮 How the Game Works
+🧰 **Built With**
 
-1. The player enters how many rounds they want to play.
- 
-2. The computer selects a random number for the round.
- 
-3. The player guesses the number within the given time.
- 
-4. The program tells whether the guess is too high or too low.
-    
-5. If the guess is correct, the score increases.
-    
-6. The next round starts with a bigger range and less time.
+🐍 Python
+🖥️ Command-Line Interface
+⏱️ time module
+🎲 random module
 
 ---
 
-🛠 Technologies Used
+🚀 **Getting Started**
 
-Python
+✔️ **Prerequisites**
+Make sure Python 3 is installed on your machine.
 
-random module
+📥 **Install & Run**
 
-time module
+1. Clone the repository:
 
+```
+git clone https://github.com/your-username/number-guessing-game.git
+```
 
-📚 What You Will Learn
+2. Open the project folder:
 
-• Using loops in Python
+```
+cd number-guessing-game
+```
 
-• Using if-else conditions
+3. Run the program:
 
-• Taking input from the user
+```
+python main.py
+```
 
-• Generating random numbers
-
-• Working with time in Python
-
-• Writing simple game logic
-
----
-
-🎓 Ideal For
-
-• Python beginners
-
-• Students learning programming fundamentals
-
-• Practice of loops and conditional statements
+*(Use your file name if it is different from `main.py`.)*
 
 ---
 
+📖 **Usage**
+
+1. Enter the number of rounds you want to play.
+2. Try to guess the computer-generated number before time runs out.
+3. Follow hints to adjust your guess.
+4. Score points for each correct guess.
+5. Next round increases in difficulty automatically.
+
+---
+
+🧪 **Example**
+
+```
+Select Round: 1
+Guess a number between 1 and 50
+You have 30 seconds.
+Your guess: 25
+Too low!
+Your guess: 40
+Too high!
+Your guess: 35
+Correct! Score: 10
+```
+
+---
+
+🖋️ **Contributing**
+
+Contributions are welcome! You can:
+• Improve the game logic
+• Add more features (e.g., high score tracking)
+• Enhance the CLI experience
+• Improve documentation
+
+Feel free to open an issue or submit a pull request.
+
+---
+
+📜 **License**
+
+This project is open-source and free to use for learning and practice.
+
+---
+
+📌 **Notes**
+
+• This game is for educational purposes and beginner practice.
+• Not intended for professional or commercial use.
 
