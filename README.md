@@ -1,76 +1,102 @@
-````markdown
-# 🎯 Number Guessing Game – Python
+🎯 Number Guessing Game – Python
 
-A simple and fun console-based Python game where the computer chooses a random number and the player tries to guess it within a limited time.  
-The game becomes more challenging in every round with a larger range and less time.
+A simple and fun console-based Python game where the computer chooses a random number and the player tries to guess it within a limited time.
 
-This project is perfect for beginners who want to practice core Python concepts.
+Each round becomes more challenging with a larger number range and a shorter time limit.
 
----
-
-## 🌟 About the Project
-
-In this game, the computer randomly selects a number and the player tries to guess it.  
-Helpful hints are shown after every guess so the player can improve their next try.
-
-The player can decide how many rounds to play, and the difficulty increases automatically after each round.
+This project is designed especially for beginners who want to practice basic Python programming.
 
 ---
 
-## ✨ Features
+📘 Project Overview
 
-- Choose how many rounds you want to play  
-- Random number is generated in every round  
-- Number range increases each round  
-  - Round 1 → 1 to 50  
-  - Round 2 → 1 to 100  
-  - Round 3 → 1 to 150  
-- Time limit starts from 30 seconds  
-- Every next round reduces time by 5 seconds  
-- Shows hints:
-  - **Too high**
-  - **Too low**
-- Total score is calculated and displayed
+The Number Guessing Game is an interactive console game built using Python.
+
+The computer generates a random number and the player must guess it correctly before the time runs out.
+
+After every guess, the program shows helpful hints so the player can improve their next guess.
+
+The player can choose how many rounds to play, and the difficulty increases automatically after each round.
 
 ---
 
-## 🧠 How the Game Works
+✨ Features
 
-1. You enter how many rounds you want to play.
-2. The computer selects a random number.
-3. You try to guess the number.
-4. The program tells you if your guess is too high or too low.
-5. If you guess correctly within the time limit, your score increases.
-6. The next round becomes harder.
+• Player can choose how many rounds to play
 
----
+• Computer generates a random number in every round
 
-## 🛠 Technologies Used
+• Number range increases in each round
 
-- Python
-- random module
-- time module
+Round 1 → 1 to 50
 
+Round 2 → 1 to 100
 
+Round 3 → 1 to 150 and so on
 
-## 📚 What You Will Learn From This Project
+• Time limit starts from 30 seconds
 
-* Using loops
-* Using if-else conditions
-* Taking input from the user
-* Generating random numbers
-* Working with time in Python
-* Building a small game using logic
+• Each next round reduces the time by 5 seconds
+
+• Displays hints
+
+– Too high
+
+– Too low
+
+• Calculates and displays the total score
 
 ---
 
-## 🎓 Suitable For
+🎮 How the Game Works
 
-* Beginners in Python
-* Students learning programming basics
-* Practice of loops and conditions
+1. The player enters how many rounds they want to play.
+ 
+2. The computer selects a random number for the round.
+ 
+3. The player guesses the number within the given time.
+ 
+4. The program tells whether the guess is too high or too low.
+    
+5. If the guess is correct, the score increases.
+    
+6. The next round starts with a bigger range and less time.
+
+---
+
+🛠 Technologies Used
+
+Python
+
+random module
+
+time module
 
 
+📚 What You Will Learn
 
-```
-```
+• Using loops in Python
+
+• Using if-else conditions
+
+• Taking input from the user
+
+• Generating random numbers
+
+• Working with time in Python
+
+• Writing simple game logic
+
+---
+
+🎓 Ideal For
+
+• Python beginners
+
+• Students learning programming fundamentals
+
+• Practice of loops and conditional statements
+
+---
+
+
